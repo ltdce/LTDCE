@@ -4,6 +4,8 @@
 
 [Official project site](https://ltdce.github.io/)
 
+**Ranking pilot** · [Download map 1.2.0][map-120] · [Download LTDCE Ranking 0.1 for macOS][ranking-01] · [Release notes and setup][ranking-release]
+
 [English](#english) · [Русский](#русский) · [한국어](#한국어) · [Português](#português) · [Español](#español) · [Français](#français)
 
 ## English
@@ -109,6 +111,9 @@ Original Legion TD map by Lisk. Base map by Team OZE. LTDCE distributes compiled
 [download]: https://github.com/ltdce/LTDCE/releases/download/v1.1.5/Legion_TD_Community_Enhanced_1.1.5.w3x
 [share]: https://github.com/ltdce/LTDCE/releases/tag/v1.1.5-share-test
 [release]: https://github.com/ltdce/LTDCE/releases/tag/v1.1.5
+[map-120]: https://github.com/ltdce/LTDCE/releases/download/v1.2.0/Legion_TD_Community_Enhanced_1.2.0.w3x
+[ranking-01]: https://github.com/ltdce/LTDCE/releases/download/v1.2.0/LTDCE-Ranking-macOS-0.1.zip
+[ranking-release]: https://github.com/ltdce/LTDCE/releases/tag/v1.2.0
 [changes]: DIFFERENCES.md
 [ideas]: https://github.com/ltdce/LTDCE/issues/new?template=sugestao.yml
 [bugs]: https://github.com/ltdce/LTDCE/issues/new?labels=bug
