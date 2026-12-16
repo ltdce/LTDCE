@@ -4,16 +4,16 @@
 
 [Official project site](https://ltdce.github.io/)
 
-**Ranking pilot** · [Download map 1.2.0][download] · [Download LTDCE Ranking 0.1 for macOS][ranking-01] · [Release notes and setup][release]
+**Ranking pilot** · [Download map 1.2.0][download] · [LTDCE Ranking 0.1 for macOS][ranking-01] · [Windows 11 x64 preview][ranking-windows-01] · [Release notes and setup][release]
 
 <!-- ranking-overview:start -->
 ### What's new in 1.2.0
 
 - **Map.** The map records the starting roster and publishes the match result for the host's companion to read. It also updates votekick. An allied vote against a low-contributing teammate needs every other active teammate. Other votes need five active players, excluding the target.
-- **Ranking.** Profiles show win rate and the number of matches counted by the server. An eligible match needs an approved host and a confirmed result. Draws, departures and unclear results stay pending during the pilot. Accounts with no counted matches show `No ranking yet`.
+- **Ranking.** Profiles show counted matches and win rate, calculated as wins divided by counted matches. An eligible match needs an approved host and a confirmed result. Draws, departures and unclear results stay pending during the pilot. Accounts with no counted matches show `No ranking yet`.
 - **LTDCE Ranking 0.1.** The optional host app reads the Warcraft III lobby and announces rankings in English, starting with the host. A player is announced once per stay and again after leaving and rejoining. The app reads the final result, keeps queued results encrypted on disk and retries uploads after connection failures.
 
-Use the same **1.2.0** map as the other players. Guests can join with the map alone. To try ranked hosting, use the macOS app, an approved host credential and mode `PHCCX1EZLG`. Automatic chat and result capture still need live multiplayer validation. [Release notes and setup][release]
+Use the same **1.2.0** map as the other players. Guests can join with the map alone. To try ranked hosting, use the companion app, an approved host credential and mode `PHCCX1EZLG`. Both downloads include everything needed to run the companion. Automatic chat and result capture still need live multiplayer validation. [Release notes and setup][release]
 <!-- ranking-overview:end -->
 
 [English](#english) · [Русский](#русский) · [한국어](#한국어) · [Português](#português) · [Español](#español) · [Français](#français)
@@ -122,6 +122,7 @@ Original Legion TD map by Lisk. Base map by Team OZE. LTDCE distributes compiled
 [share]: https://github.com/ltdce/LTDCE/releases/tag/v1.1.5-share-test
 [release]: https://github.com/ltdce/LTDCE/releases/tag/v1.2.0
 [ranking-01]: https://github.com/ltdce/LTDCE/releases/download/v1.2.0/LTDCE-Ranking-macOS-0.1.zip
+[ranking-windows-01]: https://github.com/ltdce/LTDCE/releases/download/v1.2.0/LTDCE-Ranking-Windows-0.1-x64.zip
 [changes]: DIFFERENCES.md
 [ideas]: https://github.com/ltdce/LTDCE/issues/new?template=sugestao.yml
 [bugs]: https://github.com/ltdce/LTDCE/issues/new?labels=bug
