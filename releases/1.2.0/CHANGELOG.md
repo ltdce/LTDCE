@@ -2,6 +2,14 @@
 
 This public ranking pilot pairs the Warcraft III map **1.2.0** with **LTDCE Ranking 0.1** for macOS.
 
+## Map and ranking
+
+- The map publishes the starting roster and match result so the host app can register eligible games. Guests can play using the map alone.
+- An allied votekick against a low-contributing teammate requires every other active teammate. Other votes require five active players, excluding the target.
+- Ranking profiles show win rate and matches counted by the server. The pilot counts decisive games reported by an approved host. Draws, departures and unclear results stay pending.
+
+## Companion app
+
 - The app announces win rate and total games in the lobby chat. It announces the host first and waits for that message to appear before announcing other players.
 - Each player is announced once per stay in the lobby. A confirmed departure and return allows another announcement. An account without recorded games appears as `No ranking yet`.
 - The map emits opening and result data that the companion can read from the host's Warcraft III window. The companion keeps queued results encrypted on disk and retries temporary upload failures.

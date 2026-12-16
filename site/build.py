@@ -38,6 +38,9 @@ def render_page(filename, template_name, first_reference, output_name):
         articles.append(f'<article id="{code}" lang="{code}"><h2>{escape(name)}</h2>{body}</article>')
 
     template = (ROOT / "site" / template_name).read_text(encoding="utf-8")
+    if "<!-- overview -->" in template:
+        overview = content.split("<!-- ranking-overview:start -->", 1)[1].split("<!-- ranking-overview:end -->", 1)[0]
+        template = template.replace("<!-- overview -->", f'<article lang="en">{markdown.markdown(overview + references)}</article>')
     (OUTPUT / output_name).write_text(
         template.replace("<!-- languages -->", " ".join(navigation))
         .replace("<!-- articles -->", "\n".join(articles)),
